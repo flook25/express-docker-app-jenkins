@@ -1,6 +1,12 @@
 pipeline {
+
+    tools {
+        // กำหนด NodeJS version ที่จะใช้ใน Pipeline
+        nodejs 'nodejs'
+    }
     // ใช้ agent any เพราะ build จะทำงานบน Jenkins controller (Linux container) อยู่แล้ว
     agent any
+
 
     // กำหนด environment variables
     environment {
